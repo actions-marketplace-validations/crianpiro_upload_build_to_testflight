@@ -1,0 +1,2 @@
+# Keep the example app out of the GitHub language statistics.
+example/** linguist-vendored
